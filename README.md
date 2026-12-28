@@ -1,7 +1,7 @@
 # 👋 Hi there, I'm Yoon seokchan!
 
 **"사용자 경험을 위해 성능의 한계까지 집요하게 파고드는 엔지니어입니다."**
-> 초기 번들 **96.8% 절감** 및 FCP **47% 단축** 등 수치 기반의 최적화로 기술이 비즈니스 가치로 이어지는 과정을 경험했습니다. 무한 스크롤과 이미지 최적화 등 렌더링 성능을 개선하는 과정에서 얻은 집요함으로 서비스의 성능을 고민합니다.
+> 초기 번들 **94% 절감** 및 모바일 FCP **71% 단축** 등 수치 기반의 최적화로 기술이 비즈니스 가치로 이어지는 과정을 경험했습니다. 무한 스크롤과 이미지 최적화 등 렌더링 성능을 개선하는 과정에서 얻은 집요함으로 서비스의 성능을 고민합니다.
 
 **"사람의 실수에 기대지 않고 '규칙과 시스템'으로 효율과 안정성을 통제하는 아키텍트를 지향합니다."**
 > **9가지 인증 엣지 케이스 방어**와 45개의 테스트 자동화로 런타임 오류를 차단하고, Atomic Design 기반의 UI 시스템 구축을 통해 팀 전체의 **개발 생산성을 향상**시키는 구조적 해결에 집중합니다.
@@ -17,10 +17,10 @@
 
 ## 🚀 About Me
 
-- 🎓 **Education**: 아주대학교 소프트웨어학과 (4학년, 전체평점: 3.92/4.5, 전공학점: 4.02/4.5)
+- 🎓 **Education**: 아주대학교 소프트웨어학과 (2026.02 졸업, 전체평점: 3.92/4.5, 전공학점: 4.02/4.5)
 - 💡 **Core Values**:
     - **Engineering Depth**: C/C++ 시스템 프로그래밍과 딥러닝 모델링 경험을 통해, AI가 작성한 코드의 원리를 검증하고 최적화할 수 있습니다.
-    - **Performance**: 초기 로딩 속도 최적화(96.8% 감소) 및 렌더링 성능 개선에 집착합니다.
+    - **Performance**: 초기 로딩 속도 최적화(번들 94% 감소) 및 렌더링 성능 개선에 집착합니다.
     - **User-Centric**: 실제 사용자의 피드백을 반영하여 서비스를 지속적으로 개선합니다. (AjouEvent 500+ 유저 확보)
 - 💼 **Experience**:
     - **스타트업 '넛지' & 'Witt'**: 초기 MVP 설계 및 실제 서비스 운영 경험
@@ -51,6 +51,30 @@
 
 ## 💻 Featured Projects (Web Service)
 
+### 🐰 Chansori (찬소리)
+> **카카오톡 기반 업무 요청 · 리마인드 자동화 봇 (청주대명학원)**
+> *2026.10 ~ 2026.12 (Product · Full-stack, 1인 개발)*
+
+- **Role**: 기획, 개발, 운영
+- **Key Features**:
+    - **Workflow**: 구두 지시로 누락되던 업무를 교사들이 이미 쓰던 카카오톡에서 등록하고 매일 자동으로 리마인드하도록 전환 (7주간 업무 요청 **32건** 챗봇 등록)
+    - **AI Parsing**: 양식 입력을 자연어 입력으로 바꾸고, Claude Tool Use로 의도·담당자·마감일을 구조화해 추출
+    - **Quality**: 실사용 문장 약 100건을 few-shot 예시와 회귀 테스트로 함께 활용해 파싱 품질 관리
+    - **Troubleshooting**: 카카오 5초 응답 제한을 오픈빌더 콜백과 지연 import로 해결
+- **Tech**: Next.js, TypeScript, Claude API, Kakao API, Notion API, Vercel
+
+### 🏫 [CJDM Homepage (청주대명학원 홈페이지)](https://www.cjdm.co.kr)
+> **학원 공식 홈페이지 · 상담 신청 · 관리자 CMS**
+> *2026.07 ~ 2026.12 (Full-stack, 1인 개발)*
+
+- **Role**: 기획, 개발, 운영
+- **Key Achievements**:
+    - **Growth**: GA4 커스텀 이벤트로 상담 퍼널을 계측하고 메인 랜딩을 3차례 재구성해 참여율 **29% → 58%** (오픈 직후 2주 대비 최근 8주), 홈페이지 상담 문의로 첫 신규 등록
+    - **CMS**: 홈페이지가 없던 학원에 공개 사이트와 관리자 CMS(콘텐츠·성장사례·채용·상담) 구축
+    - **Security**: 상담 접수는 서버만 저장하고, 광고 담당 역할은 개인정보가 없는 성과 화면만 보도록 권한 분리
+    - **SEO & Test**: 서버 렌더링과 JSON-LD로 검색 노출에 대응하고, Playwright E2E로 배포 전 주요 흐름 검증
+- **Tech**: Next.js 15, React 19, TypeScript, TailwindCSS, Supabase, GA4, Playwright
+
 ### 🥭 [MangoBoss (망고보스)](https://github.com/Mango-Butter)
 > **소상공인 사장님을 위한 아르바이트 관리 자동화 솔루션 (SaaS)**
 > *2025.03 ~ 2025.06 (Frontend Lead)*
@@ -58,13 +82,13 @@
 - **Role**: 프론트엔드 총괄, 아키텍처 설계, CI/CD 구축
 - **Key Features**:
     - **PWA & FCM**: 모바일 앱 경험 제공 및 실시간 푸시 알림 구현
-    - **Performance**: Code Splitting(Lazy Loading)으로 초기 번들 사이즈 **96.8% 감소** (5MB → 161KB)
+    - **Performance**: Code Splitting(Lazy Loading)으로 초기 번들 사이즈 **94% 감소** (2.2MB → 143KB, gzip)
     - **CI/CD**: GitHub Actions + AWS S3 + CloudFront를 활용한 자동 배포 파이프라인 구축
 - **Tech**: React 19, TypeScript, Zustand, TailwindCSS, AWS
 
 ### 📢 [AjouEvent (아주이벤트)](https://github.com/AjouEvent)
 > **교내 공지사항 및 행사 알림 통합 웹앱**
-> *2024.01 ~ 2026.06 (Frontend Developer)*
+> *2024.01 ~ 2025.12 (Frontend Developer)*
 
 - **Role**: 프론트엔드 개발, 성능 최적화, 운영
 - **Key Achievements**:
@@ -95,10 +119,31 @@
     - **Rapid Prototyping**: 짧은 기간 내 Git/Notion을 활용한 긴밀한 협업으로 완성도 높은 프로토타입 구현
 - **Tech**: React, JavaScript, Zustand, TailwindCSS
 
+### 🏋️ [GymSign (짐사인)](https://github.com/PaleBlueNote/gym-sign)
+> **필라테스 · 피트니스 센터를 위한 태블릿 전자계약 · 회원 관리 시스템**
+> *2025.12 (1인 개발)*
+
+- **Key Features**:
+    - **E-Signature**: Canvas 전자 서명을 받아 계약서를 A4 PDF로 변환하고 Supabase Storage에 자동 저장
+    - **Security**: Supabase Auth와 RLS로 관리자만 회원 데이터에 접근하도록 제한
+- **Tech**: React, TypeScript, TailwindCSS, Supabase, PWA
+
+### 📸 [Do-iT 4-Cut (축제 네컷사진)](https://github.com/PaleBlueNote/reactWebCam-4cut)
+> **아주대학교 축제 Do-iT 부스에서 운영한 웹 기반 네컷사진 서비스**
+> *2023 ~ 2024*
+
+- **Key Features**:
+    - **Instant Share**: 웹캠 사진과 프레임을 합성해 AWS S3에 올리고 QR 코드로 바로 전달 (축제 당일 약 **100명** 참여)
+    - **On-site Fix**: 현장 조명에 맞춰 밝기와 대비를 실시간으로 조절하는 기능 추가
+- **Tech**: React, TailwindCSS, AWS S3
+
 <br/>
 
 ## ⚙️ Engineering & AI Projects
 > **웹 기술을 넘어, 로우 레벨(Low-Level) 원리와 AI/ML 파이프라인을 다룬 경험입니다.**
+
+### 🧪 [Frontend Engineering Lab](https://github.com/PaleBlueNote/frontend-engineering-lab)
+- **Description**: Reflow vs Repaint, GPU Compositing 등 브라우저 렌더링 원리를 가설 → 구현 → 측정 → 결론 순서로 실험하고 기록하는 프로젝트 (React, Vite)
 
 ### 🧠 Deep Learning & Computer Vision
 - **[Tiny-ImageNet Efficient Learning](https://github.com/PaleBlueNote/ML_tiny-imagenet-efficient-learning)**: Tiny-Imagenet 데이터셋을 활용하여 제한된 리소스 내에서 모델 성능을 극대화하는 Efficient Learning 기법 연구 및 구현
@@ -117,12 +162,16 @@
 
 <br/>
 
-## 🏆 Awards & Languages
+## 🏆 Awards, Certifications & Languages
 
 ### Awards
 - **2025.06** | 교내 2025-1 Ajou SoftCon 개발부문(캡스톤디자인) 장려상
 - **2025.05** | 교내 2025 동아리 소학회·진로 콘테스트 동상
 - **2024.12** | 교내 2024 AJOU 부스트 스타트업 데모데이 최우수상
+
+### Certifications
+- **2026.12** | **정보처리기사** (한국산업인력공단)
+- **2026.09** | **SQLD** SQL 개발자 (한국데이터산업진흥원)
 - **2025.05** | **TOPCIT** 수준 3 (능숙형)
 
 ### Languages
@@ -139,7 +188,7 @@
 - **2023.03 ~ 2024.12** | **한터 (소프트웨어학과 소학회)** 회원
 - **2023.03 ~ 2024.12** | **UMC (대학생 개발 연합동아리)** 회원
 - **2023.03 ~ 2024.12** | **Do-iT! (IT 중앙동아리)** 임원
-- **2024.03 ~ 2025.02** | **ENTER (소프트웨어학과 학생회)** 임원
+- **2023.03 ~ 2024.02** | **ENTER (소프트웨어학과 학생회)** 임원
 
 <br/>
 
@@ -151,4 +200,5 @@
 - **Velog**: https://velog.io/@palebluenote/posts
 - **Blog (Notion)**: https://www.notion.so/PaleBuleNote-14ee1af7a51e4aa4b6cfcc49a6301d68
 - **Github**: https://github.com/PaleBlueNote
+- **LinkedIn**: [linkedin.com/in/찬-석-b800a4347](https://www.linkedin.com/in/%EC%B0%AC-%EC%84%9D-b800a4347)
 - **portfolio**: https://yoonseokchan-portfolio.vercel.app
